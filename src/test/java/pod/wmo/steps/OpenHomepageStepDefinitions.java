@@ -23,4 +23,5 @@ public class OpenHomepageStepDefinitions {
         $(".login_logo").shouldBe(visible);
     }
 
+
 }

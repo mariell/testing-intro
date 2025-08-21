@@ -4,3 +4,4 @@ Feature: Open Homepage
     Then the login page is displayed
     And the logo is visible
 
+
