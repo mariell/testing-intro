@@ -5,11 +5,7 @@ import io.cucumber.java.en.*;
 import static com.codeborne.selenide.Condition.*;
 import static com.codeborne.selenide.Selenide.*;
 
-public class OpenHomepageStepDefinitions {
-    @Given("the user opens {string}")
-    public void userCanOpenTheLoginPage(String url) {
-        open(url);
-    }
+public class OpenHomepageSteps {
 
     @Then("the logo says {string}")
     public void theLoginPageIsDisplayed(String logoText){
